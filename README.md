@@ -2,46 +2,80 @@
 
 # Prem Navin Lad
 
-**FULL-STACK DEVELOPMENT &nbsp; / &nbsp; EMBEDDED SYSTEMS &nbsp; / &nbsp; APPLIED ML**
+**Full-stack development &nbsp;·&nbsp; Embedded systems &nbsp;·&nbsp; Applied machine learning**
 
-B.Tech Computer Science · VIT Pune · Class of 2028
+B.Tech Computer Science & Engineering · VIT Pune · Class of 2028
 
-[**Projects**](#selected-projects) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/premlad/) &nbsp;·&nbsp; [**IEEE Xplore**](https://ieeexplore.ieee.org/author/530361911975348)
+<a href="https://www.linkedin.com/in/premlad/"><img alt="LinkedIn profile" src="https://img.shields.io/badge/LinkedIn-Prem%20Navin%20Lad-116b9e?style=for-the-badge"></a>
+<a href="https://ieeexplore.ieee.org/author/530361911975348"><img alt="IEEE Xplore author profile" src="https://img.shields.io/badge/IEEE%20Xplore-2%20papers-6554c0?style=for-the-badge"></a>
+
+[Web & Mobile](#web--mobile) &nbsp;·&nbsp; [Embedded & IoT](#embedded--iot) &nbsp;·&nbsp; [Machine Learning](#machine-learning)
 
 </div>
-
-```text
-prem@github:~$ ls projects/
-  sunrays-crm       resilient-edgetwin       ai-interview-platform
-```
 
 > [!NOTE]
 > **Open to internships** in full-stack development, embedded systems, IoT, and applied ML. Based in Pune and open to remote roles.
 
-## Selected projects
+## Project highlights
 
-### 🛠️ Sunrays CRM
-`Full-stack` · `Industry team project`
+| Resilient EdgeTwin | FraudOptima | AI Interview Preparation |
+| :--- | :--- | :--- |
+| Estimated winding temperature during a hardware sensor outage | **0.951 F1** on approximately 1.27M held-out simulated PaySim transactions | Adaptive mock interviews and personalized feedback for **150+ students** |
 
-A CRM for managing customer and sales workflows. The system brings a web interface, backend APIs, and persistent customer data into one application.
+## Web & Mobile
 
-### 📡 Resilient EdgeTwin
-`ESP32` · `C++` · `I²C` · `Telemetry`
+### Sunrays CRM
+**Industry-supported academic team project** · React, TypeScript, Node.js, Express, PostgreSQL, Prisma
 
-A motor-monitoring prototype with Wi-Fi and serial telemetry. **Hardware test:** When the vibration sensor stopped responding, the prototype continued reporting an estimated winding temperature.
+A CRM for solar sales and field operations. The platform tracks leads and follow-ups, supports installation verification, and provides role-based access and branch reporting.
 
-### 🤖 AI Interview Platform
-`Applied AI` · `Web application`
+### HealthHub
+**Healthcare management platform** · Next.js, Express, MongoDB
 
-An AI-assisted interview practice platform that reached **150+ students**.
+A full-stack platform with user authentication, appointment scheduling, responsive dashboards, and REST APIs for healthcare workflows.
 
-## Technical focus
+### EV Charging Station Finder
+**Mobile app** · React Native, Node.js, MongoDB
 
-| Web development | Embedded and IoT | Applied ML |
-| --- | --- | --- |
-| JavaScript · TypeScript · React | C++ · ESP32 · I²C | Python · Data preparation |
-| Node.js · REST APIs · SQL | Sensors · Wi-Fi and serial telemetry | Model training · Evaluation |
+An interactive map for locating EV charging stations across India, supported by an API and a dashboard for station analytics.
+
+## Embedded & IoT
+
+### Resilient EdgeTwin
+**Motor health monitoring** · ESP32, C++, TinyML, I²C
+
+Reads current, vibration, temperature, and humidity and streams telemetry to a browser digital twin over Wi-Fi or USB serial. An on-device decision tree handles inference. In a hardware test, a virtual sensor continued estimating winding temperature after the vibration sensor stopped responding.
+
+### IoT Floating Buoy
+**Water quality monitoring** · ESP8266 NodeMCU, DHT11, ThingSpeak
+
+A floating prototype that sends turbidity, temperature, and humidity readings to ThingSpeak over Wi-Fi. Threshold-based LEDs provide local alerts.
+
+## Machine Learning
+
+### FraudOptima
+**Payment fraud detection** · LightGBM, PyTorch, FastAPI, React
+
+A calibrated LightGBM model routes uncertain transfers to a PyTorch classifier. FastAPI serves predictions to a React monitoring dashboard. On held-out simulated PaySim data, the pipeline recorded **0.951 F1** and **0.994 AUC**.
+
+### AI Interview Preparation Platform
+**Adaptive interview practice** · Python, NLP
+
+Adaptive mock interviews give personalized feedback, with résumé analysis and career recommendations. The platform reached **150+ students**.
+
+### FaceVault
+**Privacy-preserving face authentication** · ArcFace, MediaPipe, SVM, Flask, Next.js
+
+Transforms face embeddings before verification and checks blink-based liveness. A Flask API connects the verification pipeline to a Next.js dashboard.
+
+## Technical toolkit
+
+| Full stack | Embedded & IoT | Machine learning |
+| :--- | :--- | :--- |
+| React · Next.js · React Native | ESP32 · ESP8266 · C++ | Python · scikit-learn · TinyML |
+| Node.js · Express · REST APIs | I²C · Wi-Fi · USB serial | LightGBM · PyTorch · FastAPI |
+| PostgreSQL · Prisma · MongoDB | Sensor integration · ThingSpeak | Model evaluation · Computer vision |
 
 ## Research
 
-**Two co-authored papers.** [View publications on IEEE Xplore →](https://ieeexplore.ieee.org/author/530361911975348)
+[View my two co-authored conference papers on IEEE Xplore →](https://ieeexplore.ieee.org/author/530361911975348)
