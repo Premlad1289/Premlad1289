@@ -13,9 +13,6 @@ B.Tech Computer Science & Engineering · VIT Pune · Class of 2028
 
 </div>
 
-> [!NOTE]
-> **Open to internships** in full-stack development, embedded systems, IoT, and applied ML. Based in Pune and open to remote roles.
-
 ## Project highlights
 
 | Resilient EdgeTwin | FraudOptima | AI Interview Preparation |
