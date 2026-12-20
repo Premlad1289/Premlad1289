@@ -1,26 +1,47 @@
-<h1 align="center">Prem Navin Lad</h1>
-<p align="center"><strong>Full-stack development · Embedded systems · Applied ML</strong><br>B.Tech CSE at VIT Pune · Class of 2028</p>
-<p align="center"><a href="https://www.linkedin.com/in/premlad/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://ieeexplore.ieee.org/author/530361911975348">IEEE Xplore</a></p>
+<div align="center">
+
+# Prem Navin Lad
+
+**FULL-STACK DEVELOPMENT &nbsp; / &nbsp; EMBEDDED SYSTEMS &nbsp; / &nbsp; APPLIED ML**
+
+B.Tech Computer Science · VIT Pune · Class of 2028
+
+[**Projects**](#selected-projects) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/premlad/) &nbsp;·&nbsp; [**IEEE Xplore**](https://ieeexplore.ieee.org/author/530361911975348)
+
+</div>
+
+```text
+prem@github:~$ ls projects/
+  sunrays-crm       resilient-edgetwin       ai-interview-platform
+```
+
+> [!NOTE]
+> **Open to internships** in full-stack development, embedded systems, IoT, and applied ML. Based in Pune and open to remote roles.
 
 ## Selected projects
 
-### Sunrays CRM · Full-stack industry project
-A team-built CRM for managing customer and sales workflows. The project brings a web interface, backend APIs, and persistent customer data into one application.
+### 🛠️ Sunrays CRM
+`Full-stack` · `Industry team project`
 
-### Resilient EdgeTwin · Embedded systems and IoT
-An ESP32 motor-monitoring prototype built with C++, I²C sensors, and Wi-Fi and serial telemetry. In a team hardware test, the prototype continued reporting an estimated winding temperature after the vibration sensor stopped responding.
+A CRM for managing customer and sales workflows. The system brings a web interface, backend APIs, and persistent customer data into one application.
 
-### AI Interview Platform · Applied AI
-An interview practice platform that reached 150+ students, combining an AI-assisted interview workflow with a web application.
+### 📡 Resilient EdgeTwin
+`ESP32` · `C++` · `I²C` · `Telemetry`
+
+A motor-monitoring prototype with Wi-Fi and serial telemetry. **Hardware test:** When the vibration sensor stopped responding, the prototype continued reporting an estimated winding temperature.
+
+### 🤖 AI Interview Platform
+`Applied AI` · `Web application`
+
+An AI-assisted interview practice platform that reached **150+ students**.
 
 ## Technical focus
 
-| Area | Tools and concepts |
-| --- | --- |
-| Web development | JavaScript, TypeScript, React, Node.js, REST APIs, SQL |
-| Embedded and IoT | C++, ESP32, I²C, sensor integration, Wi-Fi and serial telemetry |
-| Applied ML | Python, data preparation, model training and evaluation |
+| Web development | Embedded and IoT | Applied ML |
+| --- | --- | --- |
+| JavaScript · TypeScript · React | C++ · ESP32 · I²C | Python · Data preparation |
+| Node.js · REST APIs · SQL | Sensors · Wi-Fi and serial telemetry | Model training · Evaluation |
 
 ## Research
 
-I’ve co-authored two papers indexed in IEEE Xplore. [View publications on my IEEE author page](https://ieeexplore.ieee.org/author/530361911975348).
+**Two co-authored papers.** [View publications on IEEE Xplore →](https://ieeexplore.ieee.org/author/530361911975348)
