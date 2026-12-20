@@ -76,3 +76,16 @@ Transforms face embeddings before verification and checks blink-based liveness. 
 ## Research
 
 [View my two co-authored conference papers on IEEE Xplore →](https://ieeexplore.ieee.org/author/530361911975348)
+
+## `github --activity`
+
+<p align="center">
+  <img width="420" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=Premlad1289&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true">
+</p>
+<p align="center">
+  <img width="480" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=Premlad1289&amp;theme=github-dark-blue&amp;hide_border=true">
+</p>
+
+## `connect`
+
+📍 **Pune** · [GitHub](https://github.com/Premlad1289) · [LinkedIn](https://www.linkedin.com/in/premlad/) · [Email](mailto:premnavinlad26@gmail.com)
