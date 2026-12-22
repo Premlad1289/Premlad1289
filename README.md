@@ -1,6 +1,12 @@
 <div align="center">
 
-# Prem Navin Lad
+<pre>
+██████    ██████    ███████   ██   ██
+██   ██   ██   ██   ██        ███ ███
+██████    ██████    █████     ██ █ ██
+██        ██  ██    ██        ██   ██
+██        ██   ██   ███████   ██   ██
+</pre>
 
 **Full-stack development · Embedded systems · Applied ML**
 
@@ -16,7 +22,7 @@ B.Tech CSE · VIT Pune · Class of 2028
 
 | Project | What to look for |
 | :--- | :--- |
-| 📡 **[Resilient EdgeTwin](https://github.com/Premlad1289/Resilient_EdgeTwin)** | ESP32 motor telemetry and on-device TinyML. The browser digital twin continued receiving a winding-temperature estimate after the vibration sensor stopped responding. |
+| 👤 **FaceVault]** | Face authentication prototype with transformed ArcFace embeddings and blink-based liveness detection. A Flask API connects the verification pipeline to a Next.js dashboard. |
 | 📊 **[FraudOptima](https://github.com/Premlad1289/FraudOptima)** | Calibrated LightGBM sends uncertain transactions to a PyTorch classifier. **0.951 F1** and **0.994 AUC** on roughly **1.27M held-out simulated PaySim transactions**. |
 | 🎙️ **[AI Interview Platform](https://github.com/Premlad1289/AI-Interview-Platform-with-Adaptive-Candidate-Assessment)** | Adaptive mock interviews and feedback for **150+ students**. Explore the 3D interviewer, voice interaction, and peer practice tools. |
 | 🩺 **[HealthHub](https://github.com/Premlad1289/HealtHub)** | Expo patient app, Next.js doctor portal, and Express API for appointments and real-time messaging. |
@@ -25,10 +31,10 @@ B.Tech CSE · VIT Pune · Class of 2028
 
 ## More projects
 
-- **Sunrays CRM** · Industry-supported academic team project for solar sales and field operations. Covers lead tracking, installation verification, and branch reporting. React, Express, PostgreSQL, and Prisma.
+- **Industry Project CRM** · Industry-supported academic team project for solar sales and field operations. Covers lead tracking, installation verification, and branch reporting. React, Express, PostgreSQL, and Prisma.
 - **IoT Floating Buoy** · ESP8266 water monitoring prototype with turbidity readings, local LED alerts, and a ThingSpeak dashboard.
-- **EV Charging Station Finder** · React Native map for locating EV charging stations across India, with Node.js APIs and a station analytics dashboard.
-- **FaceVault** · Face authentication prototype with transformed ArcFace embeddings, blink-based liveness, a Flask API, and a Next.js dashboard.
+- **[EV Charging Station Finder](https://github.com/Premlad1289/EV-Charging-Station-Finder)** · React Native map for locating EV charging stations across India, with Node.js APIs and a station analytics dashboard.
+- **[Resilient EdgeTwin](https://github.com/Premlad1289/Resilient_EdgeTwin)** · ESP32 motor telemetry and on-device TinyML. The browser digital twin continued receiving a winding-temperature estimate after the vibration sensor stopped responding.
 
 ## Toolkit
 
