@@ -22,7 +22,7 @@ B.Tech CSE · VIT Pune · Class of 2028
 
 | Project | What to look for |
 | :--- | :--- |
-| 👤 **FaceVault]** | Face authentication prototype with transformed ArcFace embeddings and blink-based liveness detection. A Flask API connects the verification pipeline to a Next.js dashboard. |
+| 👤 **FaceVault** | Face authentication prototype with transformed ArcFace embeddings and blink-based liveness detection. A Flask API connects the verification pipeline to a Next.js dashboard. |
 | 📊 **[FraudOptima](https://github.com/Premlad1289/FraudOptima)** | Calibrated LightGBM sends uncertain transactions to a PyTorch classifier. **0.951 F1** and **0.994 AUC** on roughly **1.27M held-out simulated PaySim transactions**. |
 | 🎙️ **[AI Interview Platform](https://github.com/Premlad1289/AI-Interview-Platform-with-Adaptive-Candidate-Assessment)** | Adaptive mock interviews and feedback for **150+ students**. Explore the 3D interviewer, voice interaction, and peer practice tools. |
 | 🩺 **[HealthHub](https://github.com/Premlad1289/HealtHub)** | Expo patient app, Next.js doctor portal, and Express API for appointments and real-time messaging. |
