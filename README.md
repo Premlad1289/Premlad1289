@@ -2,90 +2,48 @@
 
 # Prem Navin Lad
 
-**Full-stack development &nbsp;·&nbsp; Embedded systems &nbsp;·&nbsp; Applied machine learning**
+**Full-stack development · Embedded systems · Applied ML**
 
-B.Tech Computer Science & Engineering · VIT Pune · Class of 2028
+B.Tech CSE · VIT Pune · Class of 2028
 
-<a href="https://www.linkedin.com/in/premlad/"><img alt="LinkedIn profile" src="https://img.shields.io/badge/LinkedIn-Prem%20Navin%20Lad-116b9e?style=for-the-badge"></a>
-<a href="https://ieeexplore.ieee.org/author/530361911975348"><img alt="IEEE Xplore author profile" src="https://img.shields.io/badge/IEEE%20Xplore-2%20papers-6554c0?style=for-the-badge"></a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-116b9e?style=for-the-badge)](https://www.linkedin.com/in/premlad/) [![IEEE Xplore](https://img.shields.io/badge/IEEE_Xplore-2_papers-6554c0?style=for-the-badge)](https://ieeexplore.ieee.org/author/530361911975348)
 
-[Web & Mobile](#web--mobile) &nbsp;·&nbsp; [Embedded & IoT](#embedded--iot) &nbsp;·&nbsp; [Machine Learning](#machine-learning)
+[Featured work](#featured-work) · [More projects](#more-projects) · [Toolkit](#toolkit) · [Connect](#connect)
 
 </div>
 
-## Project highlights
+## Featured work
 
-| Resilient EdgeTwin | FraudOptima | AI Interview Preparation |
+| Project | What to look for |
+| :--- | :--- |
+| 📡 **[Resilient EdgeTwin](https://github.com/Premlad1289/Resilient_EdgeTwin)** | ESP32 motor telemetry and on-device TinyML. The browser digital twin continued receiving a winding-temperature estimate after the vibration sensor stopped responding. |
+| 📊 **[FraudOptima](https://github.com/Premlad1289/FraudOptima)** | Calibrated LightGBM sends uncertain transactions to a PyTorch classifier. **0.951 F1** and **0.994 AUC** on roughly **1.27M held-out simulated PaySim transactions**. |
+| 🎙️ **[AI Interview Platform](https://github.com/Premlad1289/AI-Interview-Platform-with-Adaptive-Candidate-Assessment)** | Adaptive mock interviews and feedback for **150+ students**. Explore the 3D interviewer, voice interaction, and peer practice tools. |
+| 🩺 **[HealthHub](https://github.com/Premlad1289/HealtHub)** | Expo patient app, Next.js doctor portal, and Express API for appointments and real-time messaging. |
+| ☁️ **[AegisVault](https://github.com/Premlad1289/-AegisVault-Cloud-Native-Anti-Ransomware-WORM-Disaster-Recovery-Platform)** | AWS disaster-recovery course project with S3 Object Lock, Step Functions, and Terraform. |
+| ⚙️ **[Self-Healing OS Resource Manager](https://github.com/Premlad1289/Self-Healing-OS-Resource-Manager)** | Python prototype that monitors system resource contention and ranks recovery actions using process dependencies. |
+
+## More projects
+
+- **Sunrays CRM** · Industry-supported academic team project for solar sales and field operations. Covers lead tracking, installation verification, and branch reporting. React, Express, PostgreSQL, and Prisma.
+- **IoT Floating Buoy** · ESP8266 water monitoring prototype with turbidity readings, local LED alerts, and a ThingSpeak dashboard.
+- **EV Charging Station Finder** · React Native map for locating EV charging stations across India, with Node.js APIs and a station analytics dashboard.
+- **FaceVault** · Face authentication prototype with transformed ArcFace embeddings, blink-based liveness, a Flask API, and a Next.js dashboard.
+
+## Toolkit
+
+| Web & mobile | Embedded & IoT | ML & cloud |
 | :--- | :--- | :--- |
-| Estimated winding temperature during a hardware sensor outage | **0.951 F1** on approximately 1.27M held-out simulated PaySim transactions | Adaptive mock interviews and personalized feedback for **150+ students** |
+| React · Next.js · React Native · TypeScript | ESP32 · ESP8266 · C++ · TinyML | Python · LightGBM · PyTorch · scikit-learn |
+| Node.js · Express · PostgreSQL · MongoDB | I²C · Wi-Fi · USB serial · ThingSpeak | FastAPI · AWS · Terraform |
 
-## Web & Mobile
-
-### Sunrays CRM
-**Industry-supported academic team project** · React, TypeScript, Node.js, Express, PostgreSQL, Prisma
-
-A CRM for solar sales and field operations. The platform tracks leads and follow-ups, supports installation verification, and provides role-based access and branch reporting.
-
-### HealthHub
-**Healthcare management platform** · Next.js, Express, MongoDB
-
-A full-stack platform with user authentication, appointment scheduling, responsive dashboards, and REST APIs for healthcare workflows.
-
-### EV Charging Station Finder
-**Mobile app** · React Native, Node.js, MongoDB
-
-An interactive map for locating EV charging stations across India, supported by an API and a dashboard for station analytics.
-
-## Embedded & IoT
-
-### Resilient EdgeTwin
-**Motor health monitoring** · ESP32, C++, TinyML, I²C
-
-Reads current, vibration, temperature, and humidity and streams telemetry to a browser digital twin over Wi-Fi or USB serial. An on-device decision tree handles inference. In a hardware test, a virtual sensor continued estimating winding temperature after the vibration sensor stopped responding.
-
-### IoT Floating Buoy
-**Water quality monitoring** · ESP8266 NodeMCU, DHT11, ThingSpeak
-
-A floating prototype that sends turbidity, temperature, and humidity readings to ThingSpeak over Wi-Fi. Threshold-based LEDs provide local alerts.
-
-## Machine Learning
-
-### FraudOptima
-**Payment fraud detection** · LightGBM, PyTorch, FastAPI, React
-
-A calibrated LightGBM model routes uncertain transfers to a PyTorch classifier. FastAPI serves predictions to a React monitoring dashboard. On held-out simulated PaySim data, the pipeline recorded **0.951 F1** and **0.994 AUC**.
-
-### AI Interview Preparation Platform
-**Adaptive interview practice** · Python, NLP
-
-Adaptive mock interviews give personalized feedback, with résumé analysis and career recommendations. The platform reached **150+ students**.
-
-### FaceVault
-**Privacy-preserving face authentication** · ArcFace, MediaPipe, SVM, Flask, Next.js
-
-Transforms face embeddings before verification and checks blink-based liveness. A Flask API connects the verification pipeline to a Next.js dashboard.
-
-## Technical toolkit
-
-| Full stack | Embedded & IoT | Machine learning |
-| :--- | :--- | :--- |
-| React · Next.js · React Native | ESP32 · ESP8266 · C++ | Python · scikit-learn · TinyML |
-| Node.js · Express · REST APIs | I²C · Wi-Fi · USB serial | LightGBM · PyTorch · FastAPI |
-| PostgreSQL · Prisma · MongoDB | Sensor integration · ThingSpeak | Model evaluation · Computer vision |
-
-## Research
-
-[View my two co-authored conference papers on IEEE Xplore →](https://ieeexplore.ieee.org/author/530361911975348)
-
-## `github --activity`
+## GitHub activity
 
 <p align="center">
-  <img width="420" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=Premlad1289&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true">
-</p>
-<p align="center">
-  <img width="480" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=Premlad1289&amp;theme=github-dark-blue&amp;hide_border=true">
+  <img width="405" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=Premlad1289&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true">
+  <img width="405" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=Premlad1289&amp;theme=github-dark-blue&amp;hide_border=true">
 </p>
 
-## `connect`
+## Connect
 
-📍 **Pune** · [GitHub](https://github.com/Premlad1289) · [LinkedIn](https://www.linkedin.com/in/premlad/) · [Email](mailto:premnavinlad26@gmail.com)
+📍 **Pune** · [GitHub](https://github.com/Premlad1289) · [LinkedIn](https://www.linkedin.com/in/premlad/) · [Email](mailto:premnavinlad26@gmail.com) · [IEEE publications](https://ieeexplore.ieee.org/author/530361911975348)
